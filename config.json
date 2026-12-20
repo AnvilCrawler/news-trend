@@ -1,0 +1,38 @@
+{
+  "areas": [
+    {
+      "name": "politics",
+      "feeds": [
+        "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+        "https://feeds.politico.com/politico/print/rss.xml",
+        "https://feeds.bbci.co.uk/news/politics/rss.xml"
+      ]
+    },
+    {
+      "name": "economics",
+      "feeds": [
+        "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+        "https://feeds.bbci.co.uk/news/business/rss.xml",
+        "https://www.cnbc.com/id/10072736/device/rss/rss.html"
+      ]
+    },
+
+    {
+      "name": "world news",
+      "feeds": [
+        "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+        "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "https://www.aljazeera.com/xml/rss/all.xml"
+      ]
+    },
+    {
+      "name": "technology",
+      "feeds": [
+        "https://techcrunch.com/feed/",
+        "https://feeds.bbci.co.uk/news/technology/rss.xml",
+        "https://www.theverge.com/rss/index.xml"
+      ]
+    }
+  ],
+  "stories_per_area": 5
+}

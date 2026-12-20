@@ -1,0 +1,9 @@
+venv/
+workspace/
+__pycache__/
+*.pyc
+*.pyo
+run_output.json
+candidates.json
+story_*.md
+posted_articles.json
